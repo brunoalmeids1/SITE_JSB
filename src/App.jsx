@@ -231,7 +231,7 @@ export default function App() {
         <section id="home" className="relative min-h-[90vh] flex items-center bg-emerald-950 pt-28 pb-20 md:pt-40 md:pb-40 overflow-hidden">
           <div className="absolute inset-0 z-0">
             <video
-              src="img/mar.mp4"
+              src="/img/mar.mp4"
               autoPlay
               muted
               loop
@@ -265,7 +265,7 @@ export default function App() {
           <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-12 lg:gap-24 items-center">
             <Animate direction="left" className="relative">
               <img
-                src="img/escritorio.jpg"
+                src="/img/escritorio.jpg"
                 className="rounded-[3rem] shadow-2xl relative z-10 aspect-[4/5] object-cover grayscale hover:grayscale-0 transition-all duration-1000"
                 alt="Escritório"
               />
